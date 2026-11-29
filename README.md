@@ -1,6 +1,6 @@
 # TUMBLEWORKS — build it, then wreck it
 
-[![competition](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Valkyra54/best-physics-sandbox-game-20261129-0300/competition.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
+[![competition](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
 [![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Valkyra54/best-physics-sandbox-game-20261129-0300/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
 [![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Valkyra54/best-physics-sandbox-game-20261129-0300/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
 
